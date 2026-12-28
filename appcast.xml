@@ -5,29 +5,29 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Anew</title>
         <sparkle:bundleIdentifier>app.youyi.anew</sparkle:bundleIdentifier>
         <item>
-            <title>0.6.2</title>
-            <pubDate>Mon, 28 Dec 2026 01:53:56 +0000</pubDate>
-            <sparkle:version>16</sparkle:version>
-            <sparkle:shortVersionString>0.6.2</sparkle:shortVersionString>
+            <title>0.6.3</title>
+            <pubDate>Mon, 28 Dec 2026 07:07:32 +0000</pubDate>
+            <sparkle:version>17</sparkle:version>
+            <sparkle:shortVersionString>0.6.3</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <description sparkle:format="plain-text"><![CDATA[[zh-Hant]
-- 第一個公開的版本：選字就譯，可以換模型或 prompt 再譯、並排比較；畫面上的字也能譯，原位翻譯還在試用
-- 沒有網絡，或別的引擎都走不通時，可以按一下用這台 Mac 自己的翻譯。要先到「系統設定」→「語言與地區」→「翻譯語言…」下載好語言；錯誤可能較多，只在你按下時才用
-- 把中文譯成外文之後，按「讀回中文」，就看到那段外文說了什麼（也要先下載好語言）；每個 App 可以有自己的模型和 prompt
+- 關掉「記錄歷史」之後，什麼新的都不再寫進磁碟，在以前的段落裡再譯、再問的也一樣
+- 磁碟滿了，歷史、prompt 和設定沒存成時會說明，騰出空間後自動補存
+- 自動檢查更新改為默認開著；以前關著的，更新後會先問你一次。可以在 GitHub 回報問題：又譯複製好報告，由你貼上和送出
 [zh-Hans]
-- 第一个公开的版本：选字就译，可以换模型或提示词再译、并排比较；画面上的字也能译，原位翻译还在试用
-- 没有网络，或别的引擎都走不通时，可以点一下用这台 Mac 自己的翻译。要先到“系统设置”→“语言与地区”→“翻译语言…”下载好语言；错误可能较多，只在你点下时才用
-- 把中文译成外文之后，点“读回中文”，就看到那段外文说了什么（也要先下载好语言）；每个 App 可以有自己的模型和提示词
+- 关掉“记录历史”之后，什么新的都不再写进磁盘，在以前的段落里再译、再问的也一样
+- 磁盘满了，历史、提示词和设置没存成时会说明，腾出空间后自动补存
+- 自动检查更新改为默认开着；以前关着的，更新后会先问你一次。可以在 GitHub 反馈问题：又译复制好报告，由你粘贴和提交
 [en]
-- The first public version: select text to translate it, try again with another model or prompt, and compare. Text on the screen can be translated too; translating in place is still a trial
-- Without a network, or when no other engine works, one click translates on this Mac. First download the languages in System Settings > Language & Region > “Translation Languages…”. It may make more mistakes and is only used when you ask
-- After translating Chinese into another language, “Read Back in Chinese” shows you what the translation says (it needs the same languages). Each app can have its own model and prompt
+- With “Keep history” off, nothing new is written to the disk any more, also not what you add to earlier passages
+- When the disk is full, Anew says that history, prompts or settings could not be saved, and saves them once there is room
+- Checking for updates is now on by default; if it was off, Anew asks you first after the update. You can report a problem on GitHub: Anew copies the report, and you paste and submit it
 ]]></description>
-            <enclosure url="https://github.com/victoryuanxichen/anew-releases/releases/download/v0.6.2/Anew-0.6.2.dmg" length="6526687" type="application/octet-stream" sparkle:edSignature="YpcqG8Whlz2b685Hg1Mrj+ULV7tFKKBc4jm8qeVadX7BZIzgB7ct7CcN8u17a0j+sDWfG7uxTK8YC8t0TiK2Dw=="></enclosure>
+            <enclosure url="https://github.com/victoryuanxichen/anew-releases/releases/download/v0.6.3/Anew-0.6.3.dmg" length="6601779" type="application/octet-stream" sparkle:edSignature="0TAlMFFmJwGbzHvuNh42QZc4mHEV1HGcsDAOYgZjEBT1v+vom5YoUJKaQdvbv4/AS6zHffAqnyqnnxz0y7ZxCA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: otcaJPPtAU0TjiAuypxbl70bIZnct97enzexpRQdYVaW+8hevlv4IadK0u3+yjcnN+PYFjtzj3w9t7A5MOl8CA==
-length: 3032
+edSignature: HHrl0zX9wE1d+McJjjt5UZxZ68YXjw/M+59NypaCtSvv3yuKxASNZ4g2/21Mog2e0GV+pRc5y0z2Y3BNRClZAg==
+length: 2498
 -->
