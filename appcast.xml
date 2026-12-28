@@ -1,0 +1,33 @@
+<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Anew</title>
+        <sparkle:bundleIdentifier>app.youyi.anew</sparkle:bundleIdentifier>
+        <item>
+            <title>0.6.2</title>
+            <pubDate>Mon, 28 Dec 2026 01:53:56 +0000</pubDate>
+            <sparkle:version>16</sparkle:version>
+            <sparkle:shortVersionString>0.6.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="plain-text"><![CDATA[[zh-Hant]
+- 第一個公開的版本：選字就譯，可以換模型或 prompt 再譯、並排比較；畫面上的字也能譯，原位翻譯還在試用
+- 沒有網絡，或別的引擎都走不通時，可以按一下用這台 Mac 自己的翻譯。要先到「系統設定」→「語言與地區」→「翻譯語言…」下載好語言；錯誤可能較多，只在你按下時才用
+- 把中文譯成外文之後，按「讀回中文」，就看到那段外文說了什麼（也要先下載好語言）；每個 App 可以有自己的模型和 prompt
+[zh-Hans]
+- 第一个公开的版本：选字就译，可以换模型或提示词再译、并排比较；画面上的字也能译，原位翻译还在试用
+- 没有网络，或别的引擎都走不通时，可以点一下用这台 Mac 自己的翻译。要先到“系统设置”→“语言与地区”→“翻译语言…”下载好语言；错误可能较多，只在你点下时才用
+- 把中文译成外文之后，点“读回中文”，就看到那段外文说了什么（也要先下载好语言）；每个 App 可以有自己的模型和提示词
+[en]
+- The first public version: select text to translate it, try again with another model or prompt, and compare. Text on the screen can be translated too; translating in place is still a trial
+- Without a network, or when no other engine works, one click translates on this Mac. First download the languages in System Settings > Language & Region > “Translation Languages…”. It may make more mistakes and is only used when you ask
+- After translating Chinese into another language, “Read Back in Chinese” shows you what the translation says (it needs the same languages). Each app can have its own model and prompt
+]]></description>
+            <enclosure url="https://github.com/victoryuanxichen/anew-releases/releases/download/v0.6.2/Anew-0.6.2.dmg" length="6526687" type="application/octet-stream" sparkle:edSignature="YpcqG8Whlz2b685Hg1Mrj+ULV7tFKKBc4jm8qeVadX7BZIzgB7ct7CcN8u17a0j+sDWfG7uxTK8YC8t0TiK2Dw=="></enclosure>
+        </item>
+    </channel>
+</rss><!-- sparkle-signatures:
+edSignature: otcaJPPtAU0TjiAuypxbl70bIZnct97enzexpRQdYVaW+8hevlv4IadK0u3+yjcnN+PYFjtzj3w9t7A5MOl8CA==
+length: 3032
+-->
