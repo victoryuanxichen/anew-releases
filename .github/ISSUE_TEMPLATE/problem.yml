@@ -1,0 +1,22 @@
+name: 有東西不對勁 · Something not right
+description: 又譯出錯了，或做得不對 · Anew has failed, or did something wrong
+body:
+  - type: markdown
+    attributes:
+      value: |
+        任何人都看得到這裡寫的東西。不要貼上密鑰或私人的文字。
+        Anyone can read what you write here. Do not paste keys or private text.
+  - type: textarea
+    id: what
+    attributes:
+      label: 發生了什麼 · What happened
+    validations:
+      required: true
+  - type: textarea
+    id: report
+    attributes:
+      label: 把報告貼在這裡 · Paste the report here
+      description: 在又譯的「資料庫與設定…」→「一般」頁最下面 · In Anew, at the bottom of Library and Settings… > General
+      render: text
+    validations:
+      required: false

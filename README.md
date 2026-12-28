@@ -29,7 +29,7 @@ Mac 上的翻譯工具。在你正在用的 App 裡選一段字，譯文就出�
 
 ### 怎樣用
 
-又譯平時在選單列的「又」裡，Dock 上沒有圖標。設定在「又」→「資料庫與設定…」。歡迎視窗只出現一次；之後「平時譯成」在「默認組合」頁改，「有新版時告訴我」在「一般」頁改。
+又譯平時在選單列的「又」裡，Dock 上沒有圖標。設定在「又」→「資料庫與設定…」。歡迎視窗只出現一次；之後「平時譯成」在「默認組合」頁改，「自動檢查更新」在「一般」頁改。
 
 看不到「又」（選單列太滿，或被瀏海擋住）？從「應用程式」打開又譯，視窗就會出現；沒有的話，再打開一次。
 
@@ -57,7 +57,7 @@ Mac 上的翻譯工具。在你正在用的 App 裡選一段字，譯文就出�
 ### 你的文字去了哪裡
 
 - 要翻譯的文字，從你的 Mac 直接送到翻譯服務：開始時是有道，之後是你選的那一個。用「本機」就不送出。又譯沒有自己的伺服器，也不做統計。
-- 你要求之前，什麼都不送出。小圖標開著時，又譯會先讀一下你選的字，才決定要不要顯示；你不理它，文字就丟掉。
+- 你要求之前，你的文字不會送出。小圖標開著時，又譯會先讀一下你選的字，才決定要不要顯示；你不理它，文字就丟掉。
 - ⌥⇧S 開著時，框住的地方看得見的字都會送出，連側邊欄和聊天裡的名字，滾動或點擊後新出現的也是。再按一次就停。
 - 單詞默認先查有道詞典，即使句子用的是 AI。可以在「默認組合」關掉。
 - 歷史存在你的 Mac，可以刪除或關掉。
@@ -70,11 +70,16 @@ Mac 上的翻譯工具。在你正在用的 App 裡選一段字，譯文就出�
 
 ### 有東西不對勁？
 
-在「資料庫與設定…」的「一般」頁最下面按「寫報告」。看過之後按「複製報告」，貼給介紹你用又譯的人。又譯不會自己送出。
+在「資料庫與設定…」的「一般」頁最下面按「寫報告」。看過之後，選一個辦法：
+
+- 按「複製報告」，貼給介紹你用又譯的人。
+- 按「在 GitHub 回報」：報告會複製好，瀏覽器打開一張表，貼上去，在那裡送出。要有 GitHub 帳戶；送出的東西，任何人都看得到。
+
+又譯不會自己送出。
 
 ### 更新
 
-**不打開「一般」頁的「有新版時告訴我」，又譯從不自己找新版**。打開後，它每天問一次 GitHub；有新版時，「又」上會有一個小點：點「又」，選「有新版…」，按了「更新」才會下載。
+**「自動檢查更新」默認開著，可以關。** 第一次打開時，它在歡迎視窗最下面；關掉那個視窗之前，又譯什麼都不查。開著，它就每天向 GitHub 問一次，不附帶你的任何資料，GitHub 看得到你的網絡地址；關著就不問。之後在「一般」頁改。有新版時，「又」上會有一個小點：點「又」，選「有新版…」，按了「更新」才會下載。
 
 設定和歷史都會留著；填過的密鑰，macOS 會各問一次。
 
@@ -122,7 +127,7 @@ Mac 上的翻译工具。在你正在用的 App 里选一段字，译文就出�
 
 ### 怎样用
 
-又译平时在菜单栏的“又”里，程序坞上没有图标。设置在“又”→“资料库与设置…”。欢迎窗口只出现一次；之后“平时译成”在“默认组合”页改，“有新版时告诉我”在“通用”页改。
+又译平时在菜单栏的“又”里，程序坞上没有图标。设置在“又”→“资料库与设置…”。欢迎窗口只出现一次；之后“平时译成”在“默认组合”页改，“自动检查更新”在“通用”页改。
 
 看不到“又”（菜单栏太满，或被刘海挡住）？从“应用程序”打开又译，窗口就会出现；没有的话，再打开一次。
 
@@ -150,7 +155,7 @@ Mac 上的翻译工具。在你正在用的 App 里选一段字，译文就出�
 ### 你的文字去了哪里
 
 - 要翻译的文字，从你的 Mac 直接发送到翻译服务：开始时是有道，之后是你选的那一个。用“本机”就不发送。又译没有自己的服务器，也不做统计。
-- 你要求之前，什么都不发送。小图标开着时，又译会先读一下你选的字，才决定要不要显示；你不理它，文字就丢掉。
+- 你要求之前，你的文字不会发送。小图标开着时，又译会先读一下你选的字，才决定要不要显示；你不理它，文字就丢掉。
 - ⌥⇧S 开着时，框住的地方看得见的字都会发送，连侧边栏和聊天里的名字，滚动或点击后新出现的也是。再按一次就停。
 - 单词默认先查有道词典，即使句子用的是 AI。可以在“默认组合”关掉。
 - 历史存在你的 Mac，可以删除或关掉。
@@ -163,11 +168,16 @@ Mac 上的翻译工具。在你正在用的 App 里选一段字，译文就出�
 
 ### 有东西不对劲？
 
-在“资料库与设置…”的“通用”页最下面点“写报告”。看过之后点“复制报告”，粘贴给介绍你用又译的人。又译不会自己发送。
+在“资料库与设置…”的“通用”页最下面点“写报告”。看过之后，选一个办法：
+
+- 点“复制报告”，粘贴给介绍你用又译的人。
+- 点“在 GitHub 反馈”：报告会复制好，浏览器打开一张表，粘贴上去，在那里提交。需要 GitHub 账户；提交的内容任何人都能看到。
+
+又译不会自己发送。
 
 ### 更新
 
-**不打开“通用”页的“有新版时告诉我”，又译从不自己找新版**。打开后，它每天问一次 GitHub；有新版时，“又”上会有一个小点：点“又”，选“有新版…”，点了“更新”才会下载。
+**“自动检查更新”默认开着，可以关。** 第一次打开时，它在欢迎窗口最下面；关掉那个窗口之前，又译什么都不查。开着，它就每天向 GitHub 问一次，不附带你的任何资料，GitHub 看得到你的网络地址；关着就不问。之后在“通用”页改。有新版时，“又”上会有一个小点：点“又”，选“有新版…”，点了“更新”才会下载。
 
 设置和历史都会留着；填过的密钥，macOS 会各问一次。
 
@@ -245,7 +255,7 @@ The first time you use ⌥S or ⌥⇧S, macOS asks for “Screen & System Audio 
 ### Where your text goes
 
 - Text to be translated goes straight from your Mac to the translation service: Youdao at first, later the one you choose. With This Mac, nothing is sent. Anew has no server of its own and collects no statistics.
-- Nothing is sent before you ask. While the small icon is on, Anew looks at text you select with the mouse, to decide whether to show it. If you ignore the icon, the text is dropped.
+- None of your text is sent before you ask. While the small icon is on, Anew looks at text you select with the mouse, to decide whether to show it. If you ignore the icon, the text is dropped.
 - While ⌥⇧S is on, all text in sight in the marked area is sent, even names in side bars and chats, and so is what appears when you scroll or click. Press it again to stop.
 - Single words go to Youdao's dictionary first, even if an AI translates your sentences. You can turn that off on the Defaults page.
 - The history stays on your Mac. You can delete it or turn it off.
@@ -258,11 +268,16 @@ The first time you use ⌥S or ⌥⇧S, macOS asks for “Screen & System Audio 
 
 ### Something not right?
 
-In “Library and Settings…”, at the bottom of the General page, click “Write Report”. Read it, click “Copy Report”, and give it to the person who gave you Anew. Nothing is sent by itself.
+In “Library and Settings…”, at the bottom of the General page, click “Write Report”. Read it, then do one of these:
+
+- Click “Copy Report” and give it to the person who gave you Anew.
+- Click “Report on GitHub”. The report is copied and a form opens in your browser: paste it there and submit it. This needs a GitHub account, and anyone can read what you submit.
+
+Nothing is sent by itself.
 
 ### Updates
 
-**Unless you turn on “Tell me about new versions” on the General page, Anew never looks for new versions by itself.** When it is on, Anew asks GitHub once a day. When there is a new version, a small dot appears on 又: click 又, then “Version … Is Available”. Nothing is downloaded before you click Update.
+**“Check for updates automatically” is on by default, and you can turn it off.** When you first open Anew, the switch is at the bottom of the welcome window, and nothing is checked until you close that window. While it is on, Anew asks GitHub once a day. Nothing about you goes along; GitHub sees your network address. While it is off, Anew does not ask. Later, the switch is on the General page. When there is a new version, a small dot appears on 又: click 又, then “Version … Is Available”. Nothing is downloaded before you click Update.
 
 Your settings and history stay. macOS asks once for each key you have entered.
 
