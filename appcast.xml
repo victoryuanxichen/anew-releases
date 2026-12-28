@@ -5,29 +5,23 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Anew</title>
         <sparkle:bundleIdentifier>app.youyi.anew</sparkle:bundleIdentifier>
         <item>
-            <title>0.6.3</title>
-            <pubDate>Mon, 28 Dec 2026 07:07:32 +0000</pubDate>
-            <sparkle:version>17</sparkle:version>
-            <sparkle:shortVersionString>0.6.3</sparkle:shortVersionString>
+            <title>0.6.4</title>
+            <pubDate>Mon, 28 Dec 2026 10:15:04 +0000</pubDate>
+            <sparkle:version>18</sparkle:version>
+            <sparkle:shortVersionString>0.6.4</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <description sparkle:format="plain-text"><![CDATA[[zh-Hant]
-- 關掉「記錄歷史」之後，什麼新的都不再寫進磁碟，在以前的段落裡再譯、再問的也一樣
-- 磁碟滿了，歷史、prompt 和設定沒存成時會說明，騰出空間後自動補存
-- 自動檢查更新改為默認開著；以前關著的，更新後會先問你一次。可以在 GitHub 回報問題：又譯複製好報告，由你貼上和送出
+- 在一些用網頁做的 App 裡拖選幾行，翻譯的面板不再蓋住前面的行（要開著劃詞小圖標）
 [zh-Hans]
-- 关掉“记录历史”之后，什么新的都不再写进磁盘，在以前的段落里再译、再问的也一样
-- 磁盘满了，历史、提示词和设置没存成时会说明，腾出空间后自动补存
-- 自动检查更新改为默认开着；以前关着的，更新后会先问你一次。可以在 GitHub 反馈问题：又译复制好报告，由你粘贴和提交
+- 在一些用网页做的 App 里拖选几行，翻译的面板不再盖住前面的行（要开着划词小图标）
 [en]
-- With “Keep history” off, nothing new is written to the disk any more, also not what you add to earlier passages
-- When the disk is full, Anew says that history, prompts or settings could not be saved, and saves them once there is room
-- Checking for updates is now on by default; if it was off, Anew asks you first after the update. You can report a problem on GitHub: Anew copies the report, and you paste and submit it
+- In some apps made of web pages, the panel no longer covers the first lines when you drag over several (the icon beside selections has to be on)
 ]]></description>
-            <enclosure url="https://github.com/victoryuanxichen/anew-releases/releases/download/v0.6.3/Anew-0.6.3.dmg" length="6601779" type="application/octet-stream" sparkle:edSignature="0TAlMFFmJwGbzHvuNh42QZc4mHEV1HGcsDAOYgZjEBT1v+vom5YoUJKaQdvbv4/AS6zHffAqnyqnnxz0y7ZxCA=="></enclosure>
+            <enclosure url="https://github.com/victoryuanxichen/anew-releases/releases/download/v0.6.4/Anew-0.6.4.dmg" length="6608671" type="application/octet-stream" sparkle:edSignature="x/Y+QEsjARdxW6DK5mRVWIo5zx7x++ta/UOS97aDWRmEcDsPZZwK/e3/pppRFPXyS3LahzXGzbnfXjIgOFDGCg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: HHrl0zX9wE1d+McJjjt5UZxZ68YXjw/M+59NypaCtSvv3yuKxASNZ4g2/21Mog2e0GV+pRc5y0z2Y3BNRClZAg==
-length: 2498
+edSignature: tOAlfziTcBm7+56RMJuCvobS2eFiEYBtwNqlJgMy9iobbXjXFXwUSovC/zt52Ch/T167XXLOS0kgIzOLcDLtDw==
+length: 1691
 -->
