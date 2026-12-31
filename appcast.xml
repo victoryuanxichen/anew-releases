@@ -5,23 +5,29 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Anew</title>
         <sparkle:bundleIdentifier>app.youyi.anew</sparkle:bundleIdentifier>
         <item>
-            <title>0.6.5</title>
-            <pubDate>Thu, 31 Dec 2026 02:31:42 +0000</pubDate>
-            <sparkle:version>19</sparkle:version>
-            <sparkle:shortVersionString>0.6.5</sparkle:shortVersionString>
+            <title>0.6.6</title>
+            <pubDate>Thu, 31 Dec 2026 03:11:19 +0000</pubDate>
+            <sparkle:version>20</sparkle:version>
+            <sparkle:shortVersionString>0.6.6</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <description sparkle:format="plain-text"><![CDATA[[zh-Hant]
-- 在微信裡改用另一種方法讀取選取的文字；仍然讀不到時，會請你用截圖翻譯
+- 修好有些 App 裡選了文字卻說「沒有選取文字」
+- 在微信裡，兩種讀取的方法都會試
+- 仍然讀不到時，「寫報告」會寫明試過什麼
 [zh-Hans]
-- 在微信里改用另一种方法读取选中的文字；仍然读不到时，会请你用截图翻译
+- 修好有些 App 里选中了文字却说“没有选中文字”
+- 在微信里，两种读取的方法都会试
+- 仍然读不到时，“写报告”会写明试过什么
 [en]
-- WeChat: the selection is now read in another way. If that fails too, you are pointed to screenshot translation
+- Fixed: some apps were said to have no selected text although they had
+- WeChat: both ways of reading a selection are now tried
+- If a selection still cannot be read, the problem report says what was tried
 ]]></description>
-            <enclosure url="https://github.com/victoryuanxichen/anew-releases/releases/download/v0.6.5/Anew-0.6.5.dmg" length="6619729" type="application/octet-stream" sparkle:edSignature="Met6Yd1sNMwyPhRrM0NSzYq0WEvjbi+XqtcXMj6Cvx6XAReTOHAVqy+GRl9JKg9iXhzJneowYNyuPBz9NQfjCQ=="></enclosure>
+            <enclosure url="https://github.com/victoryuanxichen/anew-releases/releases/download/v0.6.6/Anew-0.6.6.dmg" length="6630911" type="application/octet-stream" sparkle:edSignature="uXHYnD23IGz0UZbPNImnLwClGW+wuwlmJRQaCjFrSmyR5RLcSJ0nqsY8U+uh86uhlVi7bfEdY9HBWZjtdbAhAQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 5Aql4C0ZotRYCKgey1leiN6jx/3IQJkxVRAbCaaenJvRgWLUmwE+mIdrLjoVDFE0G0pLbg2aOAF0sTE8XL8IDA==
-length: 1630
+edSignature: nNkASlNFeYeOrJHEAAGf/UgdaIzGhwvEAQ4a4N/rkkVswCI/E4SUekGLy28rbR5iN4GwH5fY84VUlmj1ydT0BQ==
+length: 1863
 -->
