@@ -5,23 +5,23 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Anew</title>
         <sparkle:bundleIdentifier>app.youyi.anew</sparkle:bundleIdentifier>
         <item>
-            <title>0.6.4</title>
-            <pubDate>Mon, 28 Dec 2026 10:15:04 +0000</pubDate>
-            <sparkle:version>18</sparkle:version>
-            <sparkle:shortVersionString>0.6.4</sparkle:shortVersionString>
+            <title>0.6.5</title>
+            <pubDate>Thu, 31 Dec 2026 02:31:42 +0000</pubDate>
+            <sparkle:version>19</sparkle:version>
+            <sparkle:shortVersionString>0.6.5</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <description sparkle:format="plain-text"><![CDATA[[zh-Hant]
-- 在一些用網頁做的 App 裡拖選幾行，翻譯的面板不再蓋住前面的行（要開著劃詞小圖標）
+- 在微信裡改用另一種方法讀取選取的文字；仍然讀不到時，會請你用截圖翻譯
 [zh-Hans]
-- 在一些用网页做的 App 里拖选几行，翻译的面板不再盖住前面的行（要开着划词小图标）
+- 在微信里改用另一种方法读取选中的文字；仍然读不到时，会请你用截图翻译
 [en]
-- In some apps made of web pages, the panel no longer covers the first lines when you drag over several (the icon beside selections has to be on)
+- WeChat: the selection is now read in another way. If that fails too, you are pointed to screenshot translation
 ]]></description>
-            <enclosure url="https://github.com/victoryuanxichen/anew-releases/releases/download/v0.6.4/Anew-0.6.4.dmg" length="6608671" type="application/octet-stream" sparkle:edSignature="x/Y+QEsjARdxW6DK5mRVWIo5zx7x++ta/UOS97aDWRmEcDsPZZwK/e3/pppRFPXyS3LahzXGzbnfXjIgOFDGCg=="></enclosure>
+            <enclosure url="https://github.com/victoryuanxichen/anew-releases/releases/download/v0.6.5/Anew-0.6.5.dmg" length="6619729" type="application/octet-stream" sparkle:edSignature="Met6Yd1sNMwyPhRrM0NSzYq0WEvjbi+XqtcXMj6Cvx6XAReTOHAVqy+GRl9JKg9iXhzJneowYNyuPBz9NQfjCQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: tOAlfziTcBm7+56RMJuCvobS2eFiEYBtwNqlJgMy9iobbXjXFXwUSovC/zt52Ch/T167XXLOS0kgIzOLcDLtDw==
-length: 1691
+edSignature: 5Aql4C0ZotRYCKgey1leiN6jx/3IQJkxVRAbCaaenJvRgWLUmwE+mIdrLjoVDFE0G0pLbg2aOAF0sTE8XL8IDA==
+length: 1630
 -->
